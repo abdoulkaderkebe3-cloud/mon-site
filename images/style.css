@@ -1,0 +1,26 @@
+body{
+    background-color:lightyellow;
+    color: blueviolet;
+    font-size: 18px;
+    line-height: 1.8;
+    font-family:"roboto","poppins";
+}
+h1{
+    color: #1f2a24;
+    font-size: 40px;
+}
+a{
+    color: #1b6b45;
+    font-weight: 400;
+}
+
+footer{
+    text-align: center;
+}
+.intro{
+    font-size:22px;
+    color:#1b6b45;
+}
+#agrafe{
+    
+}

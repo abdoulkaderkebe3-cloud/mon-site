@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <link rel="stylesheet" href="/images/style.css">
+  <meta charset="UTF-8">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  <title>Les Panthères de Yopougon</title>
+</head>
+<body>
+  <header>
+    <h1>Les Panthères de Yopougon</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="index.html">S'inscrire</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Inscris-toi pour la saison 2027</h2>
+      <p>Entraînements le mercredi et le samedi, de 16 h à 18 h, au terrain de Selmer.</p>
+
+      <!-- form : la fiche d'inscription, avec toutes ses cases -->
+      <form>
+        <!-- une div par case : l'étiquette et sa case restent ensemble -->
+        <div>
+          <!-- for et id : l'agrafe. name : le nom de rangement de la réponse.
+               required : la case est obligatoire, la fiche ne part pas si elle est vide -->
+          <label for="nom">Ton prénom et ton nom</label>
+          <input type="text" id="nom" name="nom" required>
+        </div>
+
+        <div>
+          <label for="email">Ton email</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+
+        <div>
+          <label for="naissance">Ta date de naissance</label>
+          <input type="date" id="naissance" name="naissance">
+        </div>
+
+        <div>
+          <label for="maillot">Ton numéro de maillot préféré</label>
+          <input type="number" id="maillot" name="maillot">
+        </div>
+
+        <!-- select : une liste de choix. Chaque option a une value : c'est elle qui part -->
+        <div>
+          <label for="poste">Ton poste</label>
+          <select id="poste" name="poste" required>
+            <!-- la première option est vide : avec required, on est obligé de choisir -->
+            <option value="">Choisis ton poste</option>
+            <option value="gardien">Gardien</option>
+            <option value="defenseur">Défenseur</option>
+            <option value="milieu">Milieu</option>
+            <option value="attaquant">Attaquant</option>
+          </select>
+        </div>
+
+        <!-- textarea : la grande case pour un message. Elle se ferme, elle -->
+        <div>
+          <label for="motivation">Pourquoi veux-tu rejoindre les Panthères ?</label>
+          <textarea id="motivation" name="motivation" rows="4"></textarea>
+        </div>
+
+        <!-- le bouton envoie la fiche : il est DANS le form -->
+        <button>Je m'inscris</button>
+      </form>
+    </section>
+    <section>
+      <div>
+        <p id="agrafe"> je suis kader</p>
+        <p class="intro"> rtdcrfyokhigvctujgfv</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Les Panthères de Yopougon, terrain de Selmer. Inscription gratuite.</p>
+  </footer>
+</body>
+</html>
